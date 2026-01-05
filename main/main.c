@@ -30,8 +30,8 @@
 #define LED_GPIO GPIO_NUM_8
 #define LED_BLINK_MS 50
 
-#define WIFI_SSID "ChinaUnicom-E4DA"
-#define WIFI_PASS "zhaogongkou102"
+#define WIFI_SSID "wifi"
+#define WIFI_PASS "pass"
 
 static const char *TAG = "uartbridge";
 
